@@ -817,3 +817,213 @@
 [2026-03-30T15:14:55.615+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:55.615+0000] {dag.py:3089} INFO - Sync 1 DAGs
 [2026-03-30T15:14:55.649+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:55.649+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
 [2026-03-30T15:14:55.678+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.142 seconds
+[2026-03-30T15:15:26.670+0000] {processor.py:161} INFO - Started process (PID=4474) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:15:26.671+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:15:26.674+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:26.673+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:15:26.689+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:15:26.728+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:26.728+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:15:26.758+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:26.758+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:15:26.787+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.124 seconds
+[2026-03-30T15:15:57.790+0000] {processor.py:161} INFO - Started process (PID=4524) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:15:57.792+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:15:57.796+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:57.795+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:15:57.811+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:15:57.856+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:57.856+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:15:57.889+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:57.888+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:15:57.921+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.136 seconds
+[2026-03-30T15:16:28.665+0000] {processor.py:161} INFO - Started process (PID=4574) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:16:28.667+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:16:28.671+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:28.670+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:16:28.687+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:16:28.734+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:28.734+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:16:28.936+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:28.935+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:16:28.966+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.311 seconds
+[2026-03-30T15:16:59.363+0000] {processor.py:161} INFO - Started process (PID=4624) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:16:59.365+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:16:59.368+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:59.367+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:16:59.383+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:16:59.446+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:59.445+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:16:59.479+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:59.479+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:16:59.508+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.153 seconds
+[2026-03-30T15:17:31.646+0000] {processor.py:161} INFO - Started process (PID=4672) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:17:31.647+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:17:31.649+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:17:31.648+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:17:31.666+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:17:31.721+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:17:31.720+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:17:31.759+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:17:31.759+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:17:31.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.154 seconds
+[2026-03-30T15:18:04.091+0000] {processor.py:161} INFO - Started process (PID=4722) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:18:04.094+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:18:04.098+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:04.097+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:18:04.128+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:18:04.193+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:04.192+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:18:04.229+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:04.229+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:18:04.286+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.210 seconds
+[2026-03-30T15:18:36.031+0000] {processor.py:161} INFO - Started process (PID=4772) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:18:36.033+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:18:36.038+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:36.037+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:18:36.076+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:18:36.203+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:36.202+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:18:36.274+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:36.273+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:18:36.593+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.583 seconds
+[2026-03-30T15:19:07.876+0000] {processor.py:161} INFO - Started process (PID=4824) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:19:07.878+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:19:07.881+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:07.881+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:19:07.903+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:19:07.951+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:07.951+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:19:07.986+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:07.985+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:19:08.018+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.150 seconds
+[2026-03-30T15:19:40.198+0000] {processor.py:161} INFO - Started process (PID=4873) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:19:40.200+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:19:40.206+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:40.205+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:19:40.239+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:19:40.316+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:40.316+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:19:40.359+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:40.359+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:19:40.393+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.212 seconds
+[2026-03-30T15:20:12.590+0000] {processor.py:161} INFO - Started process (PID=4927) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:20:12.592+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:20:12.595+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:12.594+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:20:12.626+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:20:12.687+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:12.687+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:20:12.726+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:12.726+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:20:12.760+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.190 seconds
+[2026-03-30T15:20:45.264+0000] {processor.py:161} INFO - Started process (PID=4977) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:20:45.265+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:20:45.267+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:45.267+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:20:45.282+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:20:45.335+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:45.334+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:20:45.579+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:45.578+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:20:45.619+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.363 seconds
+[2026-03-30T15:21:17.624+0000] {processor.py:161} INFO - Started process (PID=5029) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:21:17.626+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:21:17.630+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:17.629+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:21:17.649+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:21:17.702+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:17.702+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:21:17.907+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:17.907+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:21:17.941+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.325 seconds
+[2026-03-30T15:21:49.492+0000] {processor.py:161} INFO - Started process (PID=5077) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:21:49.494+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:21:49.496+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:49.496+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:21:49.513+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:21:49.555+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:49.555+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:21:49.587+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:49.587+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:21:49.612+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.131 seconds
+[2026-03-30T15:22:21.919+0000] {processor.py:161} INFO - Started process (PID=5128) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:22:21.920+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:22:21.923+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:21.922+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:22:21.942+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:22:21.993+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:21.993+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:22:22.030+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:22.029+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:22:22.065+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.155 seconds
+[2026-03-30T15:22:55.623+0000] {processor.py:161} INFO - Started process (PID=5189) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:22:55.626+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:22:55.629+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:55.628+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:22:55.646+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:22:55.688+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:55.688+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:22:55.898+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:55.898+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:22:55.943+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.327 seconds
+[2026-03-30T15:23:27.950+0000] {processor.py:161} INFO - Started process (PID=5237) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:23:27.952+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:23:27.957+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:27.956+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:23:27.981+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:23:28.044+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:28.044+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:23:28.359+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:28.359+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:23:28.387+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.451 seconds
+[2026-03-30T15:24:00.290+0000] {processor.py:161} INFO - Started process (PID=5289) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:24:00.292+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:24:00.294+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:00.294+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:24:00.549+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:24:00.603+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:00.602+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:24:00.655+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:00.655+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:24:00.687+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.408 seconds
+[2026-03-30T15:24:32.530+0000] {processor.py:161} INFO - Started process (PID=5337) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:24:32.531+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:24:32.534+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:32.534+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:24:32.553+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:24:32.605+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:32.605+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:24:32.641+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:32.641+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:24:32.668+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.151 seconds
+[2026-03-30T15:25:04.922+0000] {processor.py:161} INFO - Started process (PID=5389) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:25:04.924+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:25:04.927+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:04.927+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:25:04.945+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:25:04.997+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:04.997+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:25:05.035+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:05.035+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:25:05.067+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.155 seconds
+[2026-03-30T15:25:37.556+0000] {processor.py:161} INFO - Started process (PID=5447) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:25:37.558+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T15:25:37.561+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:37.560+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:25:37.578+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T15:25:37.629+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:37.629+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:25:37.665+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:37.665+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:25:37.696+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.148 seconds
+[2026-03-30T16:09:33.477+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:09:33.480+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:09:33.484+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:09:33.483+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:09:33.501+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:09:33.528+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:09:33.528+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:09:33.568+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:09:33.568+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:09:33.603+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.138 seconds
+[2026-03-30T16:10:04.283+0000] {processor.py:161} INFO - Started process (PID=253) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:10:04.285+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:10:04.288+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:04.287+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:10:04.303+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:10:04.461+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:04.460+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:10:04.487+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:04.486+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:10:04.510+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.234 seconds
+[2026-03-30T16:10:34.621+0000] {processor.py:161} INFO - Started process (PID=301) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:10:34.623+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:10:34.627+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:34.626+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:10:34.643+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:10:34.691+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:34.690+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:10:34.733+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:34.732+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:10:34.766+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.153 seconds
+[2026-03-30T16:11:05.209+0000] {processor.py:161} INFO - Started process (PID=351) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:11:05.211+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:11:05.213+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:05.213+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:11:05.233+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:11:05.286+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:05.285+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:11:05.323+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:05.323+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:11:05.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.151 seconds
+[2026-03-30T16:11:35.912+0000] {processor.py:161} INFO - Started process (PID=401) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:11:35.913+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:11:35.916+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:35.916+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:11:35.933+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:11:35.994+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:35.993+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:11:36.051+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:36.050+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:11:36.090+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.188 seconds
+[2026-03-30T16:12:07.075+0000] {processor.py:161} INFO - Started process (PID=453) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:12:07.076+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:12:07.078+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:07.078+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:12:07.092+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:12:07.137+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:07.136+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:12:07.173+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:07.173+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:12:07.202+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.135 seconds
+[2026-03-30T16:12:37.658+0000] {processor.py:161} INFO - Started process (PID=501) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:12:37.661+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:12:37.669+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:37.667+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:12:37.690+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:12:37.752+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:37.752+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:12:37.793+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:37.793+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:12:37.832+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.182 seconds
+[2026-03-30T16:13:08.668+0000] {processor.py:161} INFO - Started process (PID=553) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:13:08.669+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:13:08.672+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:08.672+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:13:08.692+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:13:08.750+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:08.750+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:13:08.802+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:08.802+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:13:08.861+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.202 seconds
+[2026-03-30T16:13:38.990+0000] {processor.py:161} INFO - Started process (PID=601) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:13:38.991+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:13:38.994+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:38.993+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:13:39.009+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:13:39.064+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:39.064+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:13:39.118+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:39.117+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:13:39.175+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.194 seconds
+[2026-03-30T16:14:09.939+0000] {processor.py:161} INFO - Started process (PID=651) to work on /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:14:09.940+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1c-pythonoperator.py for tasks to queue
+[2026-03-30T16:14:09.944+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:14:09.943+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:14:09.962+0000] {processor.py:840} INFO - DAG(s) '1c-pythonoperator' retrieved from /opt/airflow/dags/repo/1c-pythonoperator.py
+[2026-03-30T16:14:10.020+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:14:10.020+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:14:10.071+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:14:10.071+0000] {dag.py:3947} INFO - Setting next_dagrun for 1c-pythonoperator to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T16:14:10.110+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1c-pythonoperator.py took 0.178 seconds

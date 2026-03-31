@@ -1,0 +1,21 @@
+[2026-03-31T04:22:40.457+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-31T04:22:40.555+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: vendor_performance_murid_b.load scheduled__2026-03-30T00:00:00+00:00 [queued]>
+[2026-03-31T04:22:40.579+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: vendor_performance_murid_b.load scheduled__2026-03-30T00:00:00+00:00 [queued]>
+[2026-03-31T04:22:40.580+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-31T04:22:40.604+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): load> on 2026-03-30 00:00:00+00:00
+[2026-03-31T04:22:40.616+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=6114) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-31T04:22:40.618+0000] {standard_task_runner.py:64} INFO - Started process 6130 to run task
+[2026-03-31T04:22:40.617+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'vendor_performance_murid_b', 'load', 'scheduled__2026-03-30T00:00:00+00:00', '--job-id', '30', '--raw', '--subdir', 'DAGS_FOLDER/repo/dag_vendor_performance_murid_b.py', '--cfg-path', '/tmp/tmp3ga_w66o']
+[2026-03-31T04:22:40.620+0000] {standard_task_runner.py:91} INFO - Job 30: Subtask load
+[2026-03-31T04:22:40.646+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2026-03-31T04:22:40.712+0000] {task_command.py:426} INFO - Running <TaskInstance: vendor_performance_murid_b.load scheduled__2026-03-30T00:00:00+00:00 [running]> on host ce012f4e0a8c
+[2026-03-31T04:22:40.877+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='murid_b' AIRFLOW_CTX_DAG_ID='vendor_performance_murid_b' AIRFLOW_CTX_TASK_ID='load' AIRFLOW_CTX_EXECUTION_DATE='2026-03-30T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-30T00:00:00+00:00'
+[2026-03-31T04:22:40.878+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-31T04:22:40.961+0000] {base.py:84} INFO - Using connection ID 'adventure_works' for task execution.
+[2026-03-31T04:22:41.040+0000] {logging_mixin.py:188} INFO - [load] Berhasil memuat 57 vendor ke dwh.fact_vendor_performance.
+[2026-03-31T04:22:41.041+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-03-31T04:22:41.042+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-31T04:22:41.065+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=vendor_performance_murid_b, task_id=load, run_id=scheduled__2026-03-30T00:00:00+00:00, execution_date=20260330T000000, start_date=20260331T042240, end_date=20260331T042241
+[2026-03-31T04:22:41.114+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-31T04:22:41.148+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-31T04:22:41.151+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

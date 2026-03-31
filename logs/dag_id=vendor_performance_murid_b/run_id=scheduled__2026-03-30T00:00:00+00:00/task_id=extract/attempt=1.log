@@ -1,0 +1,52 @@
+[2026-03-31T04:17:32.696+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-31T04:17:32.763+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: vendor_performance_murid_b.extract scheduled__2026-03-30T00:00:00+00:00 [queued]>
+[2026-03-31T04:17:32.785+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: vendor_performance_murid_b.extract scheduled__2026-03-30T00:00:00+00:00 [queued]>
+[2026-03-31T04:17:32.785+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-31T04:17:32.814+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): extract> on 2026-03-30 00:00:00+00:00
+[2026-03-31T04:17:32.828+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=5572) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-31T04:17:32.830+0000] {standard_task_runner.py:64} INFO - Started process 5573 to run task
+[2026-03-31T04:17:32.828+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'vendor_performance_murid_b', 'extract', 'scheduled__2026-03-30T00:00:00+00:00', '--job-id', '19', '--raw', '--subdir', 'DAGS_FOLDER/repo/dag_vendor_performance_murid_b.py', '--cfg-path', '/tmp/tmp64lomqml']
+[2026-03-31T04:17:32.832+0000] {standard_task_runner.py:91} INFO - Job 19: Subtask extract
+[2026-03-31T04:17:32.862+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2026-03-31T04:17:32.942+0000] {task_command.py:426} INFO - Running <TaskInstance: vendor_performance_murid_b.extract scheduled__2026-03-30T00:00:00+00:00 [running]> on host ce012f4e0a8c
+[2026-03-31T04:17:33.158+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='murid_b' AIRFLOW_CTX_DAG_ID='vendor_performance_murid_b' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2026-03-30T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-30T00:00:00+00:00'
+[2026-03-31T04:17:33.160+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-31T04:17:33.220+0000] {base.py:84} INFO - Using connection ID 'adventure_works' for task execution.
+[2026-03-31T04:17:33.322+0000] {logging_mixin.py:188} INFO - [extract] ERROR: column poh.DueDate does not exist
+LINE 22:                 poh."DueDate",
+                         ^
+HINT:  Perhaps you meant to reference the column "pod.DueDate".
+[2026-03-31T04:17:33.323+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-31T04:17:33.325+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/repo/dag_vendor_performance_murid_b.py", line 103, in extract
+    cursor.execute(f"""
+psycopg2.errors.UndefinedColumn: column poh.DueDate does not exist
+LINE 22:                 poh."DueDate",
+                         ^
+HINT:  Perhaps you meant to reference the column "pod.DueDate".
+
+[2026-03-31T04:17:33.349+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=vendor_performance_murid_b, task_id=extract, run_id=scheduled__2026-03-30T00:00:00+00:00, execution_date=20260330T000000, start_date=20260331T041732, end_date=20260331T041733
+[2026-03-31T04:17:33.370+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 19 for task extract (column poh.DueDate does not exist
+LINE 22:                 poh."DueDate",
+                         ^
+HINT:  Perhaps you meant to reference the column "pod.DueDate".
+; 5573)
+[2026-03-31T04:17:33.407+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-03-31T04:17:33.479+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-31T04:17:33.482+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

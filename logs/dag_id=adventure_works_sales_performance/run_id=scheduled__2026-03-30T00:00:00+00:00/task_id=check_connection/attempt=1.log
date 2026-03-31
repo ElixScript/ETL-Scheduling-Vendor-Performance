@@ -1,0 +1,49 @@
+[2026-03-31T03:29:44.210+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-31T03:29:44.251+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: adventure_works_sales_performance.check_connection scheduled__2026-03-30T00:00:00+00:00 [queued]>
+[2026-03-31T03:29:44.262+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: adventure_works_sales_performance.check_connection scheduled__2026-03-30T00:00:00+00:00 [queued]>
+[2026-03-31T03:29:44.262+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-31T03:29:44.276+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): check_connection> on 2026-03-30 00:00:00+00:00
+[2026-03-31T03:29:44.283+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=1068) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-31T03:29:44.284+0000] {standard_task_runner.py:64} INFO - Started process 1069 to run task
+[2026-03-31T03:29:44.283+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'adventure_works_sales_performance', 'check_connection', 'scheduled__2026-03-30T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/repo/dag_sales_performance.py', '--cfg-path', '/tmp/tmp2qe16ny4']
+[2026-03-31T03:29:44.285+0000] {standard_task_runner.py:91} INFO - Job 2: Subtask check_connection
+[2026-03-31T03:29:44.300+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2026-03-31T03:29:44.382+0000] {task_command.py:426} INFO - Running <TaskInstance: adventure_works_sales_performance.check_connection scheduled__2026-03-30T00:00:00+00:00 [running]> on host ce012f4e0a8c
+[2026-03-31T03:29:44.490+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='adventure_works_sales_performance' AIRFLOW_CTX_TASK_ID='check_connection' AIRFLOW_CTX_EXECUTION_DATE='2026-03-30T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-30T00:00:00+00:00'
+[2026-03-31T03:29:44.491+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-31T03:29:44.536+0000] {base.py:84} INFO - Using connection ID 'adventure_works' for task execution.
+[2026-03-31T03:29:44.579+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-31T03:29:44.580+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/repo/dag_sales_performance.py", line 47, in check_connection
+    conn = hook.get_conn()
+           ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/postgres/hooks/postgres.py", line 175, in get_conn
+    self.conn = psycopg2.connect(**conn_args)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: connection to server at "host.docker.internal" (192.168.65.254), port 5433 failed: FATAL:  password authentication failed for user "airflow"
+
+[2026-03-31T03:29:44.598+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=adventure_works_sales_performance, task_id=check_connection, run_id=scheduled__2026-03-30T00:00:00+00:00, execution_date=20260330T000000, start_date=20260331T032944, end_date=20260331T032944
+[2026-03-31T03:29:44.609+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 2 for task check_connection (connection to server at "host.docker.internal" (192.168.65.254), port 5433 failed: FATAL:  password authentication failed for user "airflow"
+; 1069)
+[2026-03-31T03:29:44.618+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-03-31T03:29:44.648+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-31T03:29:44.650+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

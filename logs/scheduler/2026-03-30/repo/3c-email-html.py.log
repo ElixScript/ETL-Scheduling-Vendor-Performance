@@ -824,3 +824,213 @@
 [2026-03-30T15:14:54.450+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:54.450+0000] {dag.py:3089} INFO - Sync 1 DAGs
 [2026-03-30T15:14:54.470+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:54.470+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
 [2026-03-30T15:14:54.507+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.125 seconds
+[2026-03-30T15:15:25.525+0000] {processor.py:161} INFO - Started process (PID=4467) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:15:25.528+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:15:25.533+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:25.532+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:15:25.548+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:15:25.589+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:25.588+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:15:25.606+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:25.606+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:15:25.632+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.125 seconds
+[2026-03-30T15:15:56.663+0000] {processor.py:161} INFO - Started process (PID=4517) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:15:56.663+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:15:56.666+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:56.665+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:15:56.683+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:15:56.717+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:56.717+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:15:56.732+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:56.732+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:15:56.757+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.100 seconds
+[2026-03-30T15:16:26.910+0000] {processor.py:161} INFO - Started process (PID=4567) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:16:26.912+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:16:26.915+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:26.915+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:16:26.932+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:16:26.987+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:26.987+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:16:27.011+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:27.011+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:16:27.565+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.668 seconds
+[2026-03-30T15:16:59.190+0000] {processor.py:161} INFO - Started process (PID=4617) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:16:59.192+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:16:59.196+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:59.195+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:16:59.209+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:16:59.262+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:59.262+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:16:59.289+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:16:59.288+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:16:59.323+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.147 seconds
+[2026-03-30T15:17:31.447+0000] {processor.py:161} INFO - Started process (PID=4667) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:17:31.449+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:17:31.452+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:17:31.451+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:17:31.470+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:17:31.531+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:17:31.530+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:17:31.559+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:17:31.558+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:17:31.606+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.168 seconds
+[2026-03-30T15:18:03.881+0000] {processor.py:161} INFO - Started process (PID=4717) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:18:03.882+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:18:03.885+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:03.884+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:18:03.899+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:18:03.939+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:03.939+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:18:03.962+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:03.961+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:18:03.999+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.128 seconds
+[2026-03-30T15:18:35.411+0000] {processor.py:161} INFO - Started process (PID=4767) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:18:35.415+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:18:35.418+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:35.417+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:18:35.438+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:18:35.596+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:35.595+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:18:35.638+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:18:35.637+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:18:35.948+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.553 seconds
+[2026-03-30T15:19:07.682+0000] {processor.py:161} INFO - Started process (PID=4817) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:19:07.683+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:19:07.687+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:07.686+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:19:07.707+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:19:07.766+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:07.765+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:19:07.789+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:07.789+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:19:07.832+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.163 seconds
+[2026-03-30T15:19:38.501+0000] {processor.py:161} INFO - Started process (PID=4867) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:19:38.506+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:19:38.512+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:38.511+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:19:38.542+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:19:40.026+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:40.026+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:19:40.055+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:19:40.054+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:19:40.147+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.263 seconds
+[2026-03-30T15:20:12.471+0000] {processor.py:161} INFO - Started process (PID=4922) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:20:12.472+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:20:12.474+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:12.474+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:20:12.488+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:20:12.539+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:12.539+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:20:12.559+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:12.558+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:20:12.605+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.143 seconds
+[2026-03-30T15:20:44.902+0000] {processor.py:161} INFO - Started process (PID=4972) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:20:44.905+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:20:44.907+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:44.907+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:20:44.921+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:20:44.984+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:44.983+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:20:45.017+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:20:45.016+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:20:45.253+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.359 seconds
+[2026-03-30T15:21:17.276+0000] {processor.py:161} INFO - Started process (PID=5022) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:21:17.278+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:21:17.283+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:17.282+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:21:17.313+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:21:17.552+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:17.552+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:21:17.572+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:17.572+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:21:17.602+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.336 seconds
+[2026-03-30T15:21:47.929+0000] {processor.py:161} INFO - Started process (PID=5072) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:21:47.931+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:21:49.398+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:49.397+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:21:49.411+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:21:49.457+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:49.457+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:21:49.480+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:21:49.479+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:21:49.515+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.131 seconds
+[2026-03-30T15:22:20.232+0000] {processor.py:161} INFO - Started process (PID=5122) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:22:20.238+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:22:20.246+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:20.244+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:22:20.284+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:22:20.362+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:20.362+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:22:21.838+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:21.838+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:22:21.877+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.227 seconds
+[2026-03-30T15:22:54.948+0000] {processor.py:161} INFO - Started process (PID=5172) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:22:54.950+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:22:54.954+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:54.953+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:22:54.968+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:22:55.015+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:55.015+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:22:55.040+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:22:55.040+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:22:55.261+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.323 seconds
+[2026-03-30T15:23:27.029+0000] {processor.py:161} INFO - Started process (PID=5222) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:23:27.031+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:23:27.035+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:27.034+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:23:27.053+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:23:27.113+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:27.113+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:23:27.436+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:27.436+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:23:27.469+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.453 seconds
+[2026-03-30T15:23:59.495+0000] {processor.py:161} INFO - Started process (PID=5272) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:23:59.497+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:23:59.500+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:59.500+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:23:59.750+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:23:59.799+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:59.799+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:23:59.820+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:23:59.819+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:23:59.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.367 seconds
+[2026-03-30T15:24:32.162+0000] {processor.py:161} INFO - Started process (PID=5322) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:24:32.163+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:24:32.167+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:32.167+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:24:32.187+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:24:32.244+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:32.244+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:24:32.266+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:24:32.266+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:24:32.296+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.151 seconds
+[2026-03-30T15:25:04.512+0000] {processor.py:161} INFO - Started process (PID=5372) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:25:04.516+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:25:04.521+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:04.520+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:25:04.542+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:25:04.636+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:04.635+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:25:04.657+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:04.657+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:25:04.713+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.219 seconds
+[2026-03-30T15:25:36.995+0000] {processor.py:161} INFO - Started process (PID=5422) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:25:36.998+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T15:25:37.004+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:37.003+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:25:37.024+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T15:25:37.088+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:37.088+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:25:37.111+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:25:37.111+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T15:25:37.149+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.167 seconds
+[2026-03-30T16:09:33.020+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:09:33.022+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:09:33.025+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:09:33.024+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:09:33.040+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:09:33.072+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:09:33.072+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:09:33.099+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:09:33.099+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:09:33.134+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.122 seconds
+[2026-03-30T16:10:03.467+0000] {processor.py:161} INFO - Started process (PID=226) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:10:03.468+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:10:03.470+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:03.470+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:10:03.487+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:10:03.662+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:03.662+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:10:03.681+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:03.681+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:10:03.714+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.254 seconds
+[2026-03-30T16:10:34.171+0000] {processor.py:161} INFO - Started process (PID=276) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:10:34.173+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:10:34.176+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:34.176+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:10:34.190+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:10:34.236+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:34.236+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:10:34.257+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:10:34.257+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:10:34.292+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.129 seconds
+[2026-03-30T16:11:04.779+0000] {processor.py:161} INFO - Started process (PID=326) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:11:04.781+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:11:04.784+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:04.783+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:11:04.805+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:11:04.861+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:04.860+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:11:04.882+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:04.882+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:11:04.911+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.143 seconds
+[2026-03-30T16:11:35.511+0000] {processor.py:161} INFO - Started process (PID=376) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:11:35.512+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:11:35.515+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:35.514+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:11:35.528+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:11:35.578+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:35.578+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:11:35.600+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:11:35.599+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:11:35.629+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.128 seconds
+[2026-03-30T16:12:06.583+0000] {processor.py:161} INFO - Started process (PID=428) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:12:06.585+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:12:06.588+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:06.588+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:12:06.607+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:12:06.673+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:06.673+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:12:06.705+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:06.704+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:12:06.744+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.172 seconds
+[2026-03-30T16:12:37.125+0000] {processor.py:161} INFO - Started process (PID=476) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:12:37.128+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:12:37.131+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:37.130+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:12:37.159+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:12:37.220+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:37.219+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:12:37.245+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:12:37.245+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:12:37.282+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.165 seconds
+[2026-03-30T16:13:08.133+0000] {processor.py:161} INFO - Started process (PID=528) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:13:08.136+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:13:08.140+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:08.139+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:13:08.155+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:13:08.209+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:08.209+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:13:08.236+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:08.235+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:13:08.271+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.151 seconds
+[2026-03-30T16:13:38.349+0000] {processor.py:161} INFO - Started process (PID=576) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:13:38.353+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:13:38.356+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:38.356+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:13:38.377+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:13:38.445+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:38.444+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:13:38.484+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:13:38.483+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:13:38.561+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.223 seconds
+[2026-03-30T16:14:09.380+0000] {processor.py:161} INFO - Started process (PID=626) to work on /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:14:09.382+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3c-email-html.py for tasks to queue
+[2026-03-30T16:14:09.384+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:14:09.384+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:14:09.403+0000] {processor.py:840} INFO - DAG(s) '3c-email-html' retrieved from /opt/airflow/dags/repo/3c-email-html.py
+[2026-03-30T16:14:09.466+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:14:09.466+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T16:14:09.493+0000] {logging_mixin.py:188} INFO - [2026-03-30T16:14:09.492+0000] {dag.py:3947} INFO - Setting next_dagrun for 3c-email-html to None, run_after=None
+[2026-03-30T16:14:09.535+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3c-email-html.py took 0.165 seconds
